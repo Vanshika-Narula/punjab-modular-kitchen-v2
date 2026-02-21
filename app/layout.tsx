@@ -5,6 +5,7 @@ import Footer from "@/components/Footer";
 export const metadata = {
   title: "Punjab Modular Kitchen",
   description: "Premium modular kitchens designed for modern Punjab homes.",
+  
 };
 
 /*************  ✨ Windsurf Command ⭐  *************/
