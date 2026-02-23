@@ -57,7 +57,7 @@ export default function Navbar() {
               Kitchens
             </Link>
             <Link href="/process" className="hover:text-black">
-              Process
+              Processes
             </Link>
             {/* <Link href="/materials" className="hover:text-black">
               Materials
@@ -107,7 +107,7 @@ export default function Navbar() {
                 Kitchens
               </Link>
               <Link href="/process" onClick={() => setOpen(false)}>
-                Process
+                Processes
               </Link>
               {/* <Link href="/materials" onClick={() => setOpen(false)}>
                 Materials
